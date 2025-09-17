@@ -1,0 +1,64 @@
+    div.slider4{
+
+  width: 90%;
+  height: 240px;
+  border: 1px solid rgb(201, 201, 201);
+  border-radius: 15px;
+  margin: 20px auto;
+  direction: rtl;
+  box-sizing: border-box;
+  padding: 10px;
+
+    }
+
+    div.slider4>div.textt>svg{
+        width: 30px;
+        height: 30px;
+        position: relative;
+        bottom: 10px;
+        right :510px;
+       
+    }
+    div.slider4>div.textt>p{
+        width: 200px;
+        height: 30px;
+        margin: 20px;
+        font-size: 25px;
+        text-align: center;
+        display: inline-block;
+        position: relative;
+        bottom: 15px;
+        right: 500px;
+        margin-bottom: -50px;
+    }
+    
+    .slider4 .swiper4 {
+  width: 100%;
+  height: 100px;
+  box-sizing: border-box;
+}
+
+   .slider4 .swiper-slide {
+    height: 110px;
+    padding-top: 30px;
+    text-align: center;
+    font-size: 18px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ .slider4 .swiper-slide a {
+  display: block;
+  width: 110px;
+  height: 110px;
+  border-left: 1px solid rgb(176, 176, 176);
+   padding-left: 20px;
+}
+.slider4>.swiper-slide>a>img {
+  width: 110px;
+  height: 110px;
+ 
+  object-fit: cover;
+  display: block;
+}

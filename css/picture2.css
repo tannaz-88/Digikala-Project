@@ -1,0 +1,103 @@
+div.main>div.picture2{
+    width: 89%;
+    height: 110px;
+    margin-top: 240px;
+    margin-left: 90px;
+    background-color: rgb(230, 229, 229);
+    border-radius: 13px;
+    direction: rtl;
+    padding: 10px;
+    box-sizing: border-box;
+    
+}
+div.main>div.picture2>span.a1{
+    width: 66px;
+    height: 60px;
+    
+}
+div.main>div.picture2>span.a2{
+    width: 250px;
+    height: 28px;
+    
+}
+div.main>div.picture2>span.a1>img{
+    width: inherit;
+    height: inherit;
+    padding: 30px;
+    padding-right: 20px;
+    position: relative;
+    top: -20px;
+}
+div.main>div.picture2>span.a2>img{
+    width: inherit;
+    height: inherit;
+    padding: 30px;
+    padding-right: 10px;
+    position: relative;
+    top: -25px;
+}
+div.main>div.picture2>span.a3{
+    width: 90px;
+    height: 16px;
+    display: inline-block;
+    font-size: 20px;
+    font-weight:700;
+    font-size: 1rem;
+    border: 2px solid green; 
+    background-color: green;
+    border-radius: 20px;
+    padding: 5px;
+    color: aliceblue;
+    text-align: center;
+    position: relative;
+    top: -70px;
+    
+    
+}
+div.main>div.picture2>a{
+    width: 74px;
+    height: 74px;
+    text-decoration: none;
+}
+div.main>div.picture2>a>img{
+    width: 74px;
+    height: 74px;
+    border-radius: 100%;
+    margin-left: -10px;
+    display: inline-block;
+    position: relative;
+    bottom: 50px;
+    right: 120px;
+    margin: -10px;
+}
+div.main>div.picture2>a>span{
+    font-size: 15px;
+    font-weight: bold;
+    padding: 1px;
+    box-sizing: border-box;
+    border: none;
+    color: white;
+    border-radius: 20px;
+    background-color: rgb(254, 36, 36);
+    position: relative;
+    bottom: 40px;
+    right: 45px;
+}
+div.main>div.picture2>span.matn{
+    width: 150px;
+    height: 25px;
+    display: inline-block;
+    border: none;
+    border-radius: 100px;
+    background-color: rgb(255, 255, 255);
+    color: green;
+    font-weight: bold;
+    padding: 20px;
+    box-sizing: border-box;
+    position: relative;
+    bottom: 55px;
+    right: 60px;
+    margin-right: 70px;
+    text-align: center;
+    line-height: 6px;
+}

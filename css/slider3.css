@@ -1,0 +1,42 @@
+.slider3 {
+  width: 85%;
+  height: 370px;
+  margin: 20px auto;
+  position: relative;
+  bottom: 100px;
+}
+
+.slider3 > h1 {
+  width: 300px;
+  margin: 20px auto;
+}
+
+ 
+.mySwiper3 {
+  width: 100%;
+  height: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 100px;
+}
+
+.mySwiper3 .swiper-wrapper > .swiper-slide {
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.mySwiper3 .swiper-wrapper > .swiper-slide > img {
+  width: 100px;
+  height: 100px;
+  border-radius: 100px;
+}
+
+.mySwiper3 .swiper-wrapper > .swiper-slide span {
+  margin-top: 140px;
+  position: relative;
+  right: 85px;
+  font-size: 15px;
+}

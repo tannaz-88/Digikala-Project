@@ -1,0 +1,153 @@
+div.menu{
+  width: 100%;
+  height: 60px;
+  direction: rtl;
+  
+
+}
+div.menu>nav{
+  width: 100%;
+  height: 45px;
+
+}
+div.menu>nav>ul{
+ width: inherit; 
+ height: inherit;
+ list-style: none;
+ padding-right: 7px;
+ border-bottom: 2px solid rgb(207, 207, 207);
+ 
+}
+div.menu>nav>ul>li{
+  margin-right: 2px;
+  display: inline-block;
+  width: 110px;
+  height: inherit;
+  text-align: center;
+  line-height: 50px;
+  position: relative;
+}
+div.menu>nav>ul>li>i{
+  position: relative;
+  bottom: 55px;
+  color: #939191;
+}
+div.menu>nav>ul>li>a{
+  font-size: 15px;
+  text-decoration: none;
+  color: #7b7a7a;
+  position: relative;
+  bottom: 55px;
+}
+div.menu>nav>ul>li>svg{
+  position: relative;
+  top: 3px;
+}
+div.menu>nav>ul>li:hover{
+  border-bottom: 3px solid rgb(254, 62, 62);
+  transition: all 300ms linear ;
+
+}
+div.menu>nav>ul>li>div.submenu{
+    width: 80vw;
+    height: 790px;
+    top: 50px;
+    right: 0;
+    background-color: rgb(220, 218, 218);
+    position: absolute;
+    display: none;
+    z-index: 2;
+    overflow-x: scroll ;
+}
+div.menu>nav>ul>li:hover>div.submenu{
+    display: block;
+    width: 71vw;
+}
+div.menu>nav>ul>li:hover>div.submenu>ul{
+    list-style: none;
+    background-color: rgb(209, 208, 208);
+    width: 200px;
+    height: 40px;
+    
+    
+}
+
+
+div.menu>nav>ul>li>div.submenu>ul>li>a{
+  color: #3b3b3b;
+  text-decoration: none;
+  display: inline-block;
+  width: inherit;
+  height: inherit;
+
+}
+div.menu>nav>ul>li:hover>div.submenu>ul>li:hover{
+    background-color: rgb(242, 241, 241);
+    transition: all 200ms linear;
+}
+div.menu>nav>ul>li>div.submenu>ul>li:hover>a{
+    color: rgb(221, 56, 56);
+    transition: all 200ms linear;
+}
+div.menu>nav>ul>li>div.submenu>ul>li>div.left{
+  width: 70vw;
+  height: 790px;
+  position: absolute;
+  right: 200px;
+  top: 0;
+  display: none;
+}
+div.menu>nav>ul>li>div.submenu>ul>li>div.left>div.card{
+  width: 20%;
+  height: 300px;
+  margin-right: 5px;
+  display:inline-block;
+  
+}
+div.menu>nav>ul>li>div.submenu>ul>li>div.left>div.card>ul{
+  list-style: none;
+  width: 100%;
+  height: inherit;
+  text-align: right;
+}
+div.menu>nav>ul>li>div.submenu>ul>li>div.left>div.card>ul>a{
+  color: rgb(24, 207, 207);
+  position: relative;
+  left: 90px;
+  text-decoration: none;
+
+}
+div.menu>nav>ul>li>div.submenu>ul>li>div.left>div.card>ul>li{
+  width: 100%;
+  height: 40px;
+  position: relative;
+  right:-90px ;  
+  
+}
+div.menu>nav>ul>li>div.submenu>ul>li>div.left>div.card>ul>li>a{
+  width: 100%;
+  height: 20px;
+  color: #3b3b3b;
+  text-decoration: none;
+}
+div.menu>nav>ul>li>div.submenu>ul>li>div.left>div.card>ul>li>a>h3{
+  width: 100%;
+  height: 20px;
+  color: #3b3b3b;
+  text-decoration: none;
+
+}
+
+div.menu>nav>ul>li>div.submenu>ul>li>div.left>div.card>ul>li:hover>a{
+  color: rgb(254, 17, 17);
+  transition: all 200ms linear;
+}
+div.menu>nav>ul>li>div.submenu>ul>li>div.left>div.card>ul>li:hover>a>h3{
+  color: rgb(254, 17, 17);
+  transition: all 200ms linear;
+}
+
+
+div.menu>nav>ul>li>div.submenu>ul>li:hover>div.left{
+  display: block;
+}

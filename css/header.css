@@ -1,0 +1,77 @@
+header>div.image>img{
+    width: 100%;
+    height: 100%;
+}
+div.main>header{
+    width: 100%;
+    height: 150px;
+    position: sticky;
+    top: 0px;
+    z-index: 10;
+    background-color: white;
+    
+}
+header>div.image{
+    width: 100%;
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+div.main>header>span.s1>img{
+    width: 286px;
+    height: 40px;
+    float: right;
+}
+div.main>header>i{
+    width: 5%;
+    height: 5vh;
+    font-size: x-large;
+    margin-right: 5px;
+    margin-left: 20px;
+    color: var(--mycolor);
+}
+div.main>header>i>span{
+    margin-right: 5px;
+    margin-left: 25px;
+    color: rgb(230, 228, 228);
+}
+div.main>header>a{
+    width: 17%;
+    height: 18vh;
+    border: 2px solid rgb(226, 225, 225);
+    border-radius: 9px;
+    color: black;
+    padding: 10px;
+    box-sizing: border-box;
+    text-decoration: none;
+    margin-right: 15px;
+}
+div.main>header>a>i{
+    margin-left: 5px;
+    margin-right: 5px;
+    color: var(--mycolor);
+}
+div.main>header>span.s2>i{
+    width: 5%;
+    height: 5vh;
+    font-size: x-large;
+    margin-right: 5px;
+    color: var(--mycolor)
+  
+}
+div.main>header>label>form{
+    width: 600px;
+    height: 44px;
+    display: inline-block;
+}
+div.main>header>label>form>input{
+    width: 600px;
+    height: 44px;
+    background-color: #edecec;
+    border: none;
+    border-radius: 5px;
+    margin-top: -10px;
+    text-align: right;
+    margin-left: 270px;
+    
+}

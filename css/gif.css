@@ -1,0 +1,18 @@
+div.box{
+    width: 100%;
+    height: 300px;
+    text-align: center;
+    margin-top: 100px;
+
+} 
+div.box>div.gif{
+    width: 660px;
+    height: 300px;
+    display: inline-block;
+    margin: 20px auto;
+}
+div.box>div.gif>img{
+    width: 100%;
+    height: 260;
+    border-radius: 20px;
+}

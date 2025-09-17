@@ -1,0 +1,23 @@
+div.main>div.picture3{
+    width: 100%;
+    height: 400px;
+}
+div.main>div.picture3>div.p2{
+    display: inline-block;
+    width: 222px;
+    height: 222px;
+    margin: 20px auto;
+    padding-left: 110px;
+    margin-top: 10px;
+}
+div.main>div.picture3>div.p2>a{
+    width: inherit;
+    height: inherit;
+}
+
+div.main>div.picture3>div.p2>a>img{
+    width: 322px;
+    height: 241px;
+    margin-top: 40px;
+    border-radius: 13px;
+}

@@ -1,0 +1,98 @@
+div.forosh{
+    width: 87%;
+    height: 420px;
+    border-radius: 15px;
+    margin: 20px auto;
+    border: 1px solid #c1c1c1;
+    overflow: hidden;
+    
+}
+div.forosh>div.bakhsh{
+    width: 326px;
+    height: 416px;
+    border-right: 1px solid #dadada;
+    display: inline-block;
+    position: relative;
+}
+div.forosh>div.bakhsh>div.matn{
+    width: 326px;
+    height: 70px;
+}
+div.forosh>div.bakhsh>div.matn>h3{
+    position: absolute;
+    right: 5px;
+    
+}
+div.forosh>div.bakhsh>div.matn>p{
+    position: absolute;
+    right: 5px;
+    top: 25px;
+    
+}
+div.forosh>div.bakhsh>a.a1{
+    width: 145px;
+    height: 145px;
+    position: absolute;
+    margin-left: 30px;
+    margin-top: 20px;
+    border-right: 1px solid rgb(190, 190, 190); 
+    border-bottom: 1px solid rgb(210, 209, 209);
+}
+div.forosh>div.bakhsh>a.a2{
+    width: 145px;
+    height: 145px;
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 176px;
+    border-bottom: 1px solid rgb(203, 203, 203);
+    
+}
+div.forosh>div.bakhsh>a.a3{
+    width: 145px;
+    height: 145px;
+    position: absolute;
+    margin-top: 166px;
+    margin-left: 176px;
+
+}
+div.forosh>div.bakhsh>a.a4{
+    width: 145px;
+    height: 145px;
+    position: absolute;
+    border-right: 1px solid rgb(204, 204, 204); 
+    margin-top: 166px;
+    margin-left: 30px;
+}
+div.forosh>div.bakhsh>a.text{
+    position: absolute;
+    top: 400px;
+    left: 150px;
+    text-decoration: none;
+    color: rgb(69, 194, 194);
+    font-size: 18px;
+}
+div.forosh>div.bakhsh>svg{
+    position: absolute;
+     top: 400px;
+    left: 130px;
+}
+div.forosh>div.bakhsh>a.a1>img{
+    width: 130px;
+    height: 130px;
+    
+}
+div.forosh>div.bakhsh>a.a2>img{
+    width: 130px;
+    height: 130px;
+    margin-left: 16px;
+}
+div.forosh>div.bakhsh>a.a3>img{
+    width: 130px;
+    height: 130px;
+    margin-left: 16px;
+
+}
+div.forosh>div.bakhsh>a.a4>img{
+    width: 130px;
+    height: 130px;
+}

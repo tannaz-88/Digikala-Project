@@ -1,0 +1,35 @@
+div.mov{
+    width: 89%;
+    height: 280px;
+    margin: 20px auto;
+}
+div.mov>div.shop{
+    width: 323px;
+    height: 277px;
+    border: 1px solid rgb(204, 203, 203);
+    border-radius: 10px;
+    display: inline-block;
+    margin-left: 10px;
+    
+}
+div.mov>div.shop>div.img2{
+    width: 323px;
+    height: 200px;
+    position: absolute;
+}
+div.mov>div.shop>div.img2>img{
+    width: 323px;
+    height: 200px;
+    border-radius: 9px;
+}
+div.mov>div.shop>div.text4{
+    width: 320px;
+    height: 50px;
+    position: absolute;
+    margin-top: 200px;
+    text-align: right;
+}
+div.mov>div.shop>div.text4>p{
+    margin-top: 10px;
+    color: rgb(37, 37, 37);
+}

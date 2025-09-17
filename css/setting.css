@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+:root{
+    --mycolor:#302F2F
+}
+div.main{
+    width: 100%;
+    font-family: persian;
+}
+@font-face {
+    font-family: persian;
+    src: url(../B-Nazanin-Bold/B\ Nazanin\ Bold_0.ttf);
+}
+

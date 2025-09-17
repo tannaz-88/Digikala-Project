@@ -1,0 +1,46 @@
+div.main>div.button{
+    width: 1336px;
+    height: 20vh;
+    margin: 20px auto;
+    direction: rtl;
+}
+div.main>div.button>a{
+    width: 52px;
+    height: 52px;
+    line-height: 0;
+    
+}
+div.main>div.button>a>img{
+    width: 52px;
+    height: 52px;
+    padding: 70px;
+    
+}
+div.main>div.button>a>p{
+    display: inline-block;
+    width: 52px;
+    height: 52px;
+    line-height: 20px;
+    margin-right: -120px; 
+    font-size: 14px;  
+    color: black;
+    position: relative;
+    top: -25px;
+    text-align: center;
+}
+div.main>div.button>a>svg{
+    width: 72px;
+    height: 72px;
+    display: inline-block;
+    position: relative;
+    bottom: 70px;
+    right: 75px;
+    border-radius: 100%;
+    background-color: rgb(223, 223, 223);   
+    padding: 9px;
+}
+div.main>div.button>a>p.a{
+    position: relative;
+    right: 138px;
+    top: -40px ;
+}
